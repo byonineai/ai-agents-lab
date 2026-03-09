@@ -83,3 +83,90 @@ These courses provide foundational knowledge for building modern AI systems incl
 - retrieval augmented generation (RAG)
 - evaluation frameworks
 - agent orchestration
+
+## University-Level AI Courses
+
+These are some of the most respected university courses in artificial intelligence, machine learning, and AI systems.
+
+---
+
+### Stanford – Machine Learning
+
+Instructor: Andrew Ng
+University: Stanford
+
+One of the most famous machine learning courses.
+
+Course Link
+https://www.coursera.org/learn/machine-learning
+
+Topics covered:
+
+- Supervised learning
+- Neural networks
+- Optimization
+- Machine learning systems
+
+---
+
+### Stanford – CS224N: NLP with Deep Learning
+
+University: Stanford
+
+Course Link
+https://web.stanford.edu/class/cs224n/
+
+Topics covered:
+
+- Transformers
+- Attention mechanisms
+- Language models
+- NLP systems
+
+---
+
+### MIT – Introduction to Deep Learning
+
+University: MIT
+
+Course Link
+https://introtodeeplearning.com/
+
+Topics covered:
+
+- Deep neural networks
+- Computer vision
+- sequence modeling
+- generative models
+
+---
+
+### Berkeley – CS285 Deep Reinforcement Learning
+
+University: UC Berkeley
+
+Course Link
+https://rail.eecs.berkeley.edu/deeprlcourse/
+
+Topics covered:
+
+- reinforcement learning
+- policy optimization
+- robotics
+- decision making systems
+
+---
+
+### Stanford – CS25 Transformers United
+
+University: Stanford
+
+Course Link
+https://web.stanford.edu/class/cs25/
+
+Topics covered:
+
+- transformers
+- foundation models
+- generative AI
+- scaling laws
